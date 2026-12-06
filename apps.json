@@ -1,0 +1,97 @@
+{
+  "name": "YTKACE",
+  "identifier": "io.github.itzzace.ytkace",
+  "subtitle": "YouTube with downloads, SponsorBlock and background playback",
+  "description": "AltStore source for YTKACE, an open-source YouTube enhancement for iOS.",
+  "iconURL": "https://itzzace.github.io/ytkace/icon.png",
+  "website": "https://itzzace.github.io/ytkace/",
+  "tintColor": "#FF0033",
+  "featuredApps": [
+    "com.google.ios.youtube"
+  ],
+  "apps": [
+    {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "subtitle": "Open-source YouTube enhancement",
+      "localizedDescription": "YTKACE 1.2.0 for YouTube.\n\nIncluded:\n• Downloads: video, audio, Shorts and whole playlists\n• Background playback, PiP, loop, speed controls\n• SponsorBlock\n• Play next / play last queue without Premium\n• OLED mode, Liquid Glass UI on iOS 26, tab editor\n• 15 languages\n\nNot affiliated with YouTube or Google.",
+      "iconURL": "https://itzzace.github.io/ytkace/icon.png",
+      "tintColor": "#FF0033",
+      "category": "entertainment",
+      "screenshots": [
+        "https://itzzace.github.io/ytkace/screenshots/video-player.png",
+        "https://itzzace.github.io/ytkace/screenshots/glass-menu.png",
+        "https://itzzace.github.io/ytkace/screenshots/glass-quality-sheet.png",
+        "https://itzzace.github.io/ytkace/screenshots/glass-download.png",
+        "https://itzzace.github.io/ytkace/screenshots/glass-share-sheet.png",
+        "https://itzzace.github.io/ytkace/screenshots/glass-settings.png",
+        "https://itzzace.github.io/ytkace/screenshots/player-settings.png",
+        "https://itzzace.github.io/ytkace/screenshots/video-download-menu.png",
+        "https://itzzace.github.io/ytkace/screenshots/shorts-download-menu.png",
+        "https://itzzace.github.io/ytkace/screenshots/download-progress.png",
+        "https://itzzace.github.io/ytkace/screenshots/download-library.png",
+        "https://itzzace.github.io/ytkace/screenshots/audio-player.png",
+        "https://itzzace.github.io/ytkace/screenshots/audio-queue.png",
+        "https://itzzace.github.io/ytkace/screenshots/sponsorblock-settings.png",
+        "https://itzzace.github.io/ytkace/screenshots/tab-editor.png",
+        "https://itzzace.github.io/ytkace/screenshots/settings.png"
+      ],
+      "versions": [
+        {
+          "version": "21.47.6",
+          "buildVersion": "21.47.6",
+          "marketingVersion": "1.2.0 (YouTube 21.47.6)",
+          "date": "2026-12-05",
+          "localizedDescription": "YTKACE 1.2.0 on YouTube 21.47.6. Needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
+          "size": 143520669,
+          "sha256": "73e6de5a8066cc1b4171e754dfb4cefb8e8b10bf554171943c45e820ae97a75d",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "marketingVersion": "1.2.0 (YouTube 21.33.6)",
+          "date": "2026-12-05",
+          "localizedDescription": "YTKACE 1.2.0 on YouTube 21.33.6, for iOS 16.",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa",
+          "size": 134658199,
+          "sha256": "55c6b1d959d4059c3cb77dbe3acf4ff94ea31c6d86fb01d0f119a5ca3f0a1051",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.group-session",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Required by YouTube.",
+          "NSBluetoothPeripheralUsageDescription": "Required by YouTube.",
+          "NSCameraUsageDescription": "Required by YouTube.",
+          "NSContactsUsageDescription": "Required by YouTube.",
+          "NSLocalNetworkUsageDescription": "Required by YouTube.",
+          "NSLocationWhenInUseUsageDescription": "Required by YouTube.",
+          "NSMicrophoneUsageDescription": "Required by YouTube.",
+          "NSPhotoLibraryUsageDescription": "Save downloaded videos to Photos.",
+          "NSUserTrackingUsageDescription": "Required by YouTube."
+        }
+      }
+    }
+  ],
+  "news": []
+}

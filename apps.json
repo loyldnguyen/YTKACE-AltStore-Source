@@ -59,6 +59,17 @@
           "size": 134658199,
           "sha256": "55c6b1d959d4059c3cb77dbe3acf4ff94ea31c6d86fb01d0f119a5ca3f0a1051",
           "minOSVersion": "16.0"
+        },
+        {
+          "version": "21.46.3",
+          "buildVersion": "21.46.3",
+          "marketingVersion": "1.1.8 (YouTube 21.46.3)",
+          "date": "2026-11-15",
+          "localizedDescription": "by @itzzace0\n\nThe FlareStore certificate giveaway is still going in the YTKACE Telegram channel: https://t.me/ytkace\n\nWhat's new:\n• Updated to YouTube 21.46.3\n• Added Return YouTube Dislike for videos, Shorts and the description panel\n• YTKACE and YouTube buttons can now be mixed in the top row and the fullscreen bar\n• Added a left button column, and every player button can now be edited in the layout editor\n• Added fullscreen bar button toggles\n• Added a compact Quality Button and quality settings for AirPlay and Low Power Mode\n• Added an option to bypass the Premium device streaming limit\n• Added Shorts feed filters for live streams and posts\n• Shorts auto-scroll now waits while you read comments\n• Reworked Swipe to Seek and hold speed\n• PiP now uses native iOS PiP\n\nFixed:\n• Crash when the fullscreen buttons rebuild\n• PiP not starting again after a Short or after the first time\n• PiP starting when leaving the app with the video paused\n• Player download button with HLS\n• Captions turning back on after turning them off\n• Shorts missing on channels opened from a Short\n• Tab bar taps when the Shorts tab is hidden\n• Glass tab bar hidden behind incognito and the sleep timer strip\n• Controls hiding while using buttons, hold speed seeking, backup restore and title overlap\n\nYouTube 21.46.3 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.1.8_YouTube_21.46.3.ipa` for iOS 17 and newer\n• `YTKACE_1.1.8_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.8/YTKACE_1.1.8_YouTube_21.46.3.ipa",
+          "size": 141821255,
+          "sha256": "5b4570509eaee80672a10f7befdc8bcef692105b887d386494b0179de82d0c4d",
+          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -80,15 +91,15 @@
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSAppleMusicUsageDescription": "Required by YouTube.",
-          "NSBluetoothPeripheralUsageDescription": "Required by YouTube.",
           "NSCameraUsageDescription": "Required by YouTube.",
-          "NSContactsUsageDescription": "Required by YouTube.",
+          "NSUserTrackingUsageDescription": "Required by YouTube.",
+          "NSBluetoothPeripheralUsageDescription": "Required by YouTube.",
           "NSLocalNetworkUsageDescription": "Required by YouTube.",
-          "NSLocationWhenInUseUsageDescription": "Required by YouTube.",
+          "NSAppleMusicUsageDescription": "Required by YouTube.",
           "NSMicrophoneUsageDescription": "Required by YouTube.",
-          "NSPhotoLibraryUsageDescription": "Save downloaded videos to Photos.",
-          "NSUserTrackingUsageDescription": "Required by YouTube."
+          "NSLocationWhenInUseUsageDescription": "Required by YouTube.",
+          "NSContactsUsageDescription": "Required by YouTube.",
+          "NSPhotoLibraryUsageDescription": "Save downloaded videos to Photos."
         }
       }
     }

@@ -3,9 +3,9 @@
   "identifier": "io.github.itzzace.ytkace",
   "subtitle": "YouTube with downloads, SponsorBlock and background playback",
   "description": "AltStore source for YTKACE, an open-source YouTube enhancement for iOS.",
-  "iconURL": "https://itzzace.github.io/ytkace/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/loyldnguyen/YTKACE-AltStore-Source/main/icon.png",
   "website": "https://itzzace.github.io/ytkace/",
-  "tintColor": "#FF0033",
+  "tintColor": "#FF3D7F",
   "featuredApps": [
     "com.google.ios.youtube"
   ],
@@ -16,8 +16,8 @@
       "developerName": "itzzace",
       "subtitle": "Open-source YouTube enhancement",
       "localizedDescription": "YTKACE 1.2.0 for YouTube.\n\nIncluded:\n• Downloads: video, audio, Shorts and whole playlists\n• Background playback, PiP, loop, speed controls\n• SponsorBlock\n• Play next / play last queue without Premium\n• OLED mode, Liquid Glass UI on iOS 26, tab editor\n• 15 languages\n\nNot affiliated with YouTube or Google.",
-      "iconURL": "https://itzzace.github.io/ytkace/icon.png",
-      "tintColor": "#FF0033",
+      "iconURL": "https://raw.githubusercontent.com/loyldnguyen/YTKACE-AltStore-Source/main/icon.jpg",
+      "tintColor": "#FF3D7F",
       "category": "entertainment",
       "screenshots": [
         "https://itzzace.github.io/ytkace/screenshots/video-player.png",

@@ -7,7 +7,7 @@
 [![Thêm vào AltStore](https://img.shields.io/badge/Thêm%20vào-AltStore-1C7EF2?style=for-the-badge&logo=apple&logoColor=white)](https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/loyldnguyen/YTKACE-AltStore-Source/main/apps.json)
 [![Thêm vào SideStore](https://img.shields.io/badge/Thêm%20vào-SideStore-8A2BE2?style=for-the-badge&logo=apple&logoColor=white)](https://intradeus.github.io/http-protocol-redirector?r=sidestore://source?url=https://raw.githubusercontent.com/loyldnguyen/YTKACE-AltStore-Source/main/apps.json)
 
-[![Cập nhật source](https://img.shields.io/github/actions/workflow/status/loyldnguyen/YTKACE-AltStore-Source/update-source.yml?style=flat-square&label=t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt)](https://github.com/loyldnguyen/YTKACE-AltStore-Source/actions)
+[![Cập nhật source](https://img.shields.io/github/actions/workflow/status/loyldnguyen/YTKACE-AltStore-Source/main.yml?style=flat-square&label=t%E1%BB%B1%20c%E1%BA%ADp%20nh%E1%BA%ADt)](https://github.com/loyldnguyen/YTKACE-AltStore-Source/actions)
 [![YTKACE mới nhất](https://img.shields.io/github/v/release/itzzace/ytkace?style=flat-square&label=YTKACE)](https://github.com/itzzace/ytkace/releases/latest)
 [![Lần cập nhật cuối](https://img.shields.io/github/last-commit/loyldnguyen/YTKACE-AltStore-Source?style=flat-square&label=c%E1%BA%ADp%20nh%E1%BA%ADt%20l%E1%BA%A7n%20cu%E1%BB%91i)](https://github.com/loyldnguyen/YTKACE-AltStore-Source/commits/main)
 
@@ -73,7 +73,7 @@ Muốn chạy ngay: tab **Actions** → **Cập nhật AltStore source** → **R
 │   └── update_source.py               # Script cập nhật
 └── .github/
     └── workflows/
-        └── update-source.yml          # Lịch chạy tự động
+        └── main.yml                   # Lịch chạy tự động
 ```
 
 </details>

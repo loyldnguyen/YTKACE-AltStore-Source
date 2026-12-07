@@ -39,6 +39,28 @@
       ],
       "versions": [
         {
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
+          "marketingVersion": "1.2.1 (YouTube 21.49.5)",
+          "date": "2026-12-07",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+          "size": 145151766,
+          "sha256": "247a9255e4f284317420f06d159e7bb66d0157d40143042920e34576c147b2ca",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "marketingVersion": "1.2.1 (YouTube 21.33.6)",
+          "date": "2026-12-07",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
+          "size": 134788310,
+          "sha256": "6354481ae9c6c5a75d5426c7fe8fc5f80da22bed1450e59594ec9a553f8e6586",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "21.47.6",
           "buildVersion": "21.47.6",
           "marketingVersion": "1.2.0 (YouTube 21.47.6)",
@@ -48,17 +70,6 @@
           "size": 143520669,
           "sha256": "73e6de5a8066cc1b4171e754dfb4cefb8e8b10bf554171943c45e820ae97a75d",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "marketingVersion": "1.2.0 (YouTube 21.33.6)",
-          "date": "2026-12-05",
-          "localizedDescription": "YTKACE 1.2.0 on YouTube 21.33.6, for iOS 16.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa",
-          "size": 134658199,
-          "sha256": "55c6b1d959d4059c3cb77dbe3acf4ff94ea31c6d86fb01d0f119a5ca3f0a1051",
-          "minOSVersion": "16.0"
         },
         {
           "version": "21.46.3",

@@ -39,6 +39,28 @@
       ],
       "versions": [
         {
+          "version": "21.50.4",
+          "buildVersion": "21.50.4",
+          "marketingVersion": "1.2.2 (YouTube 21.50.4)",
+          "date": "2026-12-13",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "size": 146182910,
+          "sha256": "6f12f3fe82c502b6b31543a9ab62ecf1de3fdb6d5a92f224a0d9b4ba3631345b",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "marketingVersion": "1.2.2 (YouTube 21.33.6)",
+          "date": "2026-12-13",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 134948183,
+          "sha256": "a086b18527c2cfaed4bbb5a9aaf5b9436372e5009050618157f3bf84b5977ef5",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "21.49.5",
           "buildVersion": "21.49.5",
           "marketingVersion": "1.2.1 (YouTube 21.49.5)",
@@ -48,17 +70,6 @@
           "size": 145151766,
           "sha256": "247a9255e4f284317420f06d159e7bb66d0157d40143042920e34576c147b2ca",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "marketingVersion": "1.2.1 (YouTube 21.33.6)",
-          "date": "2026-12-07",
-          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 134788310,
-          "sha256": "6354481ae9c6c5a75d5426c7fe8fc5f80da22bed1450e59594ec9a553f8e6586",
-          "minOSVersion": "16.0"
         },
         {
           "version": "21.47.6",
